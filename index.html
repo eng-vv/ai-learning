@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Verivolt AI Learning</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+    <span></span><span></span><span></span>
+  </button>
+  <div class="sidebar-overlay" id="sidebarOverlay"></div>
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-brand">
+      <div class="brand-logo">V</div>
+      <div class="brand-text">
+        <div class="brand-name">VERIVOLT</div>
+        <div class="brand-subtitle">AI Learning</div>
+      </div>
+    </div>
+    <nav class="sidebar-nav" id="sidebarNav"></nav>
+    <div class="sidebar-progress" id="sidebarProgress">
+      <div class="progress-label">Overall Progress</div>
+      <div class="progress-bar">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+      <div class="progress-text" id="progressText">0 / 13 topics</div>
+    </div>
+  </aside>
+  <main class="main" id="main">
+    <header class="topbar">
+      <div class="search-container">
+        <svg class="search-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+        </svg>
+        <input type="text" class="search-input" id="searchInput" placeholder="Search topics, concepts, terms..." autocomplete="off">
+        <kbd class="search-shortcut">Ctrl+K</kbd>
+        <div class="search-results" id="searchResults"></div>
+      </div>
+    </header>
+    <div class="content" id="content">
+      <div class="landing" id="landing">
+        <div class="landing-hero">
+          <h1>Verivolt AI Learning</h1>
+          <p class="landing-motto">"Your agent is only as good as what you help it remember."</p>
+        </div>
+        <div class="landing-phases" id="landingPhases"></div>
+        <div class="landing-start">
+          <button class="btn btn-primary" id="startBtn">Start with Topic 1 →</button>
+          <p class="landing-note">Your progress is saved automatically on this machine. Close the browser and come back anytime.</p>
+        </div>
+      </div>
+      <div class="topic-view" id="topicView" style="display:none;">
+        <div class="topic-breadcrumbs" id="breadcrumbs"></div>
+        <div class="topic-header">
+          <div class="topic-meta" id="topicMeta"></div>
+          <h1 class="topic-title" id="topicTitle"></h1>
+        </div>
+        <article class="topic-body" id="topicBody"></article>
+        <div class="topic-takeaway" id="topicTakeaway"></div>
+        <div class="topic-complete-bar" id="topicCompleteBar">
+          <button class="btn btn-complete" id="markCompleteBtn">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>
+            Mark as Complete
+          </button>
+        </div>
+        <nav class="topic-nav" id="topicNav"></nav>
+      </div>
+    </div>
+  </main>
+  <script src="js/content.js"></script>
+  <script src="js/renderer.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
